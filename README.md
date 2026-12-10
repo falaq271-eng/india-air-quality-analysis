@@ -31,3 +31,6 @@ Python (pandas, matplotlib), SQL (SQLite), Looker Studio
 
 ## Limitations
 Cities have different amounts of data, so rankings should be read with care.
+Cities were not monitored for the same period. Delhi has data from January 2015, but cities like Aizawl, Kochi and Ernakulam only have data from early 2020, so their averages are not directly comparable.
+Data ends in July 2020, so late 2020 is missing, and early 2020 includes the COVID-19 lockdown, when pollution was lower.
+Rankings of average AQI across cities should be read with care. A fairer comparison uses only cities with near-complete data for the same year (see the 2019 comparison).
